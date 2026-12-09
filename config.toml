@@ -1,0 +1,6 @@
+[wrapper]
+path = "~/.config/QQ/versions/3.2.36-55173/wrapper.node"
+
+[server]
+addr = "127.0.0.1:11480"
+root = "/api"
